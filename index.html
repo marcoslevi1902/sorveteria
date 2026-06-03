@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Doce Gelato — Sorvetes artesanais, açaí, milk-shakes e sobremesas geladas. Delivery e loja em São Paulo.">
+  <title>Doce Gelato | Sorveteria Artesanal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">Doce <span>Gelato</span> 🍦</a>
+      <nav class="nav" id="nav">
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#cardapio">Cardápio</a>
+        <a href="#promocoes">Promoções</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#lojas">Lojas</a>
+        <a href="#pedido">Pedir</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a href="#pedido" class="btn btn--primary header__cta">Fazer pedido</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero__bg"></div>
+      <div class="hero__shapes">
+        <span class="shape shape--1"></span>
+        <span class="shape shape--2"></span>
+        <span class="shape shape--3"></span>
+      </div>
+      <div class="container hero__content">
+        <p class="hero__tag">🌿 Ingredientes naturais · Produção diária</p>
+        <h1 class="hero__title">O sorvete que <span>derrete</span> o coração</h1>
+        <p class="hero__text">Mais de 40 sabores artesanais, açaí premium, milk-shakes cremosos e tortas geladas. Peça no delivery ou venha tomar na loja!</p>
+        <div class="hero__actions">
+          <a href="#pedido" class="btn btn--primary btn--lg">Pedir agora</a>
+          <a href="#cardapio" class="btn btn--outline btn--lg">Ver cardápio</a>
+        </div>
+        <div class="hero__badges">
+          <div class="badge">
+            <strong>40+</strong>
+            <span>Sabores</span>
+          </div>
+          <div class="badge">
+            <strong>4,9</strong>
+            <span>No iFood</span>
+          </div>
+          <div class="badge">
+            <strong>3</strong>
+            <span>Lojas em SP</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="destaques">
+      <div class="container destaques__grid">
+        <article class="destaque reveal">
+          <span class="destaque__emoji">🍨</span>
+          <h3>Artesanal de verdade</h3>
+          <p>Produzido diariamente na nossa fábrica — sem conservantes artificiais.</p>
+        </article>
+        <article class="destaque reveal">
+          <span class="destaque__emoji">🛵</span>
+          <h3>Delivery rápido</h3>
+          <p>iFood, Rappi e pedido direto. Embalagem térmica que mantém a textura.</p>
+        </article>
+        <article class="destaque reveal">
+          <span class="destaque__emoji">🎂</span>
+          <h3>Festas e eventos</h3>
+          <p>Carrinho de sorvete, picolés personalizados e bolos gelados sob encomenda.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section sobre" id="sobre">
+      <div class="container">
+        <div class="sobre__grid">
+          <div class="sobre__visual reveal">
+            <div class="sobre__img sobre__img--main"></div>
+            <div class="sobre__img sobre__img--secondary"></div>
+            <div class="sobre__badge">Desde <strong>2016</strong></div>
+          </div>
+          <div class="sobre__text reveal">
+            <span class="label">Nossa história</span>
+            <h2 class="title">Doce na medida, <span>gelado</span> na alma</h2>
+            <p>A Doce Gelato começou numa cozinha de bairro com três sabores e muito amor. Hoje somos referência em sorveteria artesanal na zona oeste de São Paulo.</p>
+            <p>Usamos leite fresco, frutas da estação, chocolate belga e opções veganas com base de coco. Cada pote que sai da nossa fábrica passa por controle de qualidade rigoroso.</p>
+            <ul class="sobre__list">
+              <li>✓ Opções sem lactose e veganas</li>
+              <li>✓ Picolés de fruta 100% natural</li>
+              <li>✓ Casquinha, pote e copão — você escolhe</li>
+              <li>✓ Programa de fidelidade no app</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section sabor-semana">
+      <div class="container sabor-semana__inner reveal">
+        <div class="sabor-semana__img"></div>
+        <div class="sabor-semana__content">
+          <span class="label label--light">Sabor da semana</span>
+          <h2 class="title title--light">Pistache com <span>framboesa</span></h2>
+          <p>Creme de pistache italiano com calda de framboesa artesanal. Disponível até domingo ou enquanto durar o estoque!</p>
+          <div class="sabor-semana__price">
+            <span>Pote 500ml</span>
+            <strong>R$ 34,90</strong>
+          </div>
+          <a href="#pedido" class="btn btn--white">Quero experimentar</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cardapio" id="cardapio">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="label">Cardápio</span>
+          <h2 class="title">Escolha seu <span>prazer</span> gelado</h2>
+          <p class="subtitle">Preços para consumo na loja. Delivery com taxa conforme app.</p>
+        </div>
+
+        <div class="cardapio-nav reveal" id="cardapioNav">
+          <button class="cardapio-tab active" data-cat="sorvetes">Sorvetes</button>
+          <button class="cardapio-tab" data-cat="acai">Açaí</button>
+          <button class="cardapio-tab" data-cat="milkshakes">Milk-shakes</button>
+          <button class="cardapio-tab" data-cat="picole">Picolés</button>
+          <button class="cardapio-tab" data-cat="tortas">Tortas & bolos</button>
+          <button class="cardapio-tab" data-cat="combos">Combos</button>
+        </div>
+
+        <div class="cardapio-list reveal" id="cardapioList"></div>
+
+        <p class="cardapio-note reveal">🌱 Consulte sabores veganos e sem lactose na loja. Tamanhos: baby (1 bola) · médio (2) · grande (3).</p>
+      </div>
+    </section>
+
+    <section class="section promocoes" id="promocoes">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="label">Promoções</span>
+          <h2 class="title">Ofertas <span>geladinhas</span></h2>
+        </div>
+        <div class="promos-grid reveal">
+          <article class="promo promo--hot">
+            <span class="promo__tag">Terça</span>
+            <h3>2ª bola grátis</h3>
+            <p>Em qualquer copo médio ou grande. Válido nas lojas físicas.</p>
+          </article>
+          <article class="promo">
+            <span class="promo__tag">Família</span>
+            <h3>Pote 1kg</h3>
+            <p>Até 3 sabores · de <s>R$ 59</s> por <strong>R$ 47,90</strong></p>
+          </article>
+          <article class="promo">
+            <span class="promo__tag">Delivery</span>
+            <h3>Frete grátis</h3>
+            <p>Pedidos acima de R$ 60 pelo WhatsApp da loja.</p>
+          </article>
+          <article class="promo">
+            <span class="promo__tag">Fidelidade</span>
+            <h3>10 = 1 grátis</h3>
+            <p>Cadastre-se no app e acumule selos a cada compra.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section galeria" id="galeria">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="label">Galeria</span>
+          <h2 class="title">Momentos <span>doces</span></h2>
+        </div>
+        <div class="galeria-grid reveal">
+          <div class="galeria-item galeria-item--tall"><div class="galeria-img galeria-img--1"></div></div>
+          <div class="galeria-item"><div class="galeria-img galeria-img--2"></div></div>
+          <div class="galeria-item"><div class="galeria-img galeria-img--3"></div></div>
+          <div class="galeria-item"><div class="galeria-img galeria-img--4"></div></div>
+          <div class="galeria-item galeria-item--wide"><div class="galeria-img galeria-img--5"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section lojas" id="lojas">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="label">Onde estamos</span>
+          <h2 class="title">Nossas <span>lojas</span></h2>
+        </div>
+        <div class="lojas-grid reveal">
+          <article class="loja">
+            <h4>Pinheiros</h4>
+            <p>Rua dos Pinheiros, 220</p>
+            <p>Seg–Dom · 11h – 22h</p>
+            <a href="tel:+551132221111">(11) 3222-1111</a>
+          </article>
+          <article class="loja">
+            <h4>Vila Madalena</h4>
+            <p>Rua Harmonia, 88</p>
+            <p>Seg–Dom · 12h – 23h</p>
+            <a href="tel:+551132222222">(11) 3222-2222</a>
+          </article>
+          <article class="loja">
+            <h4>Moema</h4>
+            <p>Av. Ibirapuera, 3100</p>
+            <p>Ter–Dom · 11h – 21h</p>
+            <a href="tel:+551132223333">(11) 3222-3333</a>
+          </article>
+        </div>
+        <div class="delivery-bar reveal">
+          <span>Também no</span>
+          <a href="#" class="delivery-chip">iFood</a>
+          <a href="#" class="delivery-chip">Rappi</a>
+          <a href="https://wa.me/5511998877665" class="delivery-chip delivery-chip--wa">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section depoimentos">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="label">Clientes</span>
+          <h2 class="title">Quem provou, <span>aprova</span></h2>
+        </div>
+        <div class="depoimentos-grid reveal">
+          <blockquote class="depoimento">
+            <div class="depoimento__stars">★★★★★</div>
+            <p>"O de ninho com Nutella é vício. Textura cremosa de verdade, não aquele gelo cheio de ar."</p>
+            <footer>— Camila R.</footer>
+          </blockquote>
+          <blockquote class="depoimento">
+            <div class="depoimento__stars">★★★★★</div>
+            <p>"Contratei o carrinho pro aniversário da minha filha. Criançada amou e o atendimento foi impecável."</p>
+            <footer>— Paulo Henrique</footer>
+          </blockquote>
+          <blockquote class="depoimento">
+            <div class="depoimento__stars">★★★★★</div>
+            <p>"Finalmente sorvete vegano que não parece gelo. O de cacau com coco é meu favorito."</p>
+            <footer>— Beatriz L.</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pedido" id="pedido">
+      <div class="container pedido__grid">
+        <div class="pedido__info reveal">
+          <span class="label">Pedidos</span>
+          <h2 class="title">Peça sem <span>sair de casa</span></h2>
+          <p>Preencha o formulário e enviamos o link de pagamento ou confirmação pelo WhatsApp.</p>
+          <ul class="pedido__tips">
+            <li>Entrega em até 45 min (raio de 5 km)</li>
+            <li>Potes térmicos sem taxa de embalagem</li>
+            <li>Retirada na loja com 10% de desconto</li>
+          </ul>
+        </div>
+        <form class="pedido__form reveal" id="pedidoForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="pedNome">Seu nome</label>
+              <input type="text" id="pedNome" required placeholder="Nome">
+            </div>
+            <div class="form-group">
+              <label for="pedTel">WhatsApp</label>
+              <input type="tel" id="pedTel" required placeholder="(11) 99999-9999">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="pedLoja">Loja mais próxima</label>
+            <select id="pedLoja" required>
+              <option value="">Selecione</option>
+              <option value="pinheiros">Pinheiros</option>
+              <option value="madalena">Vila Madalena</option>
+              <option value="moema">Moema</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="pedTipo">O que deseja?</label>
+            <select id="pedTipo" required>
+              <option value="sorvete">Sorvete (casquinha/copo/pote)</option>
+              <option value="acai">Açaí</option>
+              <option value="milkshake">Milk-shake</option>
+              <option value="picole">Picolés</option>
+              <option value="torta">Torta gelada</option>
+              <option value="evento">Orçamento para evento</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="pedDetalhes">Detalhes do pedido</label>
+            <textarea id="pedDetalhes" rows="3" placeholder="Sabores, tamanho, endereço de entrega..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--block btn--lg">Enviar pedido</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section contato" id="contato">
+      <div class="container contato__grid">
+        <div class="contato__info reveal">
+          <span class="label">Contato</span>
+          <h2 class="title">Fale com a <span>gente</span></h2>
+          <p><strong>E-mail</strong><br><a href="mailto:oi@docegelato.com.br">oi@docegelato.com.br</a></p>
+          <p><strong>Franquias</strong><br><a href="mailto:franquia@docegelato.com.br">franquia@docegelato.com.br</a></p>
+          <p><strong>Instagram</strong><br><a href="#">@docegelato</a></p>
+          <div class="contato__social">
+            <a href="#">Instagram</a>
+            <a href="#">TikTok</a>
+            <a href="#">Facebook</a>
+          </div>
+        </div>
+        <div class="mapa reveal">
+          <iframe
+            title="Doce Gelato Pinheiros"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.2!2d-46.68!3d-23.56!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjPCsDMzJzAwLjAiUyA0NsKwNDAnMDAuMCJX!5e0!3m2!1spt-BR!2sbr!4v1"
+            loading="lazy"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#" class="logo">Doce <span>Gelato</span> 🍦</a>
+      <p>© 2026 Doce Gelato. Feito com amor e muito gelo.</p>
+      <div class="footer__links">
+        <a href="#">Privacidade</a>
+        <a href="#">Trabalhe conosco</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
